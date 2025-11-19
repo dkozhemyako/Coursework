@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\StudentTestingSystem.BLL\StudentTestingSystem.BLL.csproj" />
+    <ProjectReference Include="..\StudentTestingSystem.DAL\StudentTestingSystem.DAL.csproj" />
+    <ProjectReference Include="..\StudentTestingSystem.Domain\StudentTestingSystem.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
